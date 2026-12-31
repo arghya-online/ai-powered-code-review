@@ -4,6 +4,12 @@
     "moduleResolution": "bundler",
     "target": "ES2023",
     "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
     "esModuleInterop": true,
     "ignoreDeprecations": "6.0",
     "lib": [
